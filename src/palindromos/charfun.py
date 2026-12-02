@@ -1,8 +1,24 @@
+"""
+Módulo: charfun.py
+
+Descripción:
+Comprueba si una cadena de texto es un palíndromo,
+ignorando espacios, signos de puntuación, mayúsculas,
+minúsculas y marcas diacríticas.
+
+Autora: Cristina Fernández
+"""
+
 import unicodedata
 
 
 def esPalindromo(cadena):
-    """Comprueba si una cadena es palíndroma."""
+    """
+    Comprueba si una cadena es palíndroma.
+
+    Devuelve True si es palíndroma y False en caso contrario.
+    Lanza TypeError si el argumento no es una cadena.
+    """
 
     if not isinstance(cadena, str):
         raise TypeError("El argumento debe ser una cadena de texto")
@@ -23,6 +39,8 @@ def esPalindromo(cadena):
 
 
 def main():
+    """Solicita frases al usuario hasta que escriba 'salir'."""
+
     while True:
         frase = input("Introduce una frase (o escribe 'salir'): ")
 
