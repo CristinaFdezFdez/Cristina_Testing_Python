@@ -1,0 +1,2 @@
+# Este proyecto no necesita dependencias externas.
+# Se utilizan exclusivamente módulos de la biblioteca estándar de Python 3.

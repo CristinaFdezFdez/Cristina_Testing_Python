@@ -1,5 +1,4 @@
 """Pruebas unitarias de esPalindromo."""
-
 import unittest
 
 from palindromos.charfun import esPalindromo
